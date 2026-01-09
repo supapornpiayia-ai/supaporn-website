@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Supaporn</title>
+
+<!-- ฟอนต์ลายมือ Mali + Sriracha -->
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@300;400;500;600&family=Sriracha&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Mali', cursive;
+        background: #fff7fa;
+        color: #444;
+    }
+
+    /* เมนูด้านบน */
+    nav {
+        background: #ffffff;
+        padding: 15px;
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        position: sticky;
+        top: 0;
+        border-bottom: 2px solid #ffc7dc;
+        z-index: 100;
+    }
+
+    nav a {
+        color: #ff6fa9;
+        font-family: 'Sriracha', cursive;
+        text-decoration: none;
+        font-size: 20px;
+        padding: 6px 14px;
+        background: #ffe1ec;
+        border-radius: 10px;
+        transition: 0.2s;
+    }
+
+    nav a:hover {
+        background: #ffb6d9;
+        color: white;
+    }
+
+    /* ส่วนหัว */
+    header {
+        text-align: center;
+        padding: 70px 20px;
+        background: linear-gradient(to bottom, #ffb6d9, #ffe3ee);
+        color: white;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 48px;
+        font-family: 'Sriracha', cursive;
+    }
+
+    header p {
+        font-size: 22px;
+    }
+
+    /* กล่องเนื้อหา */
+    .section {
+        width: 85%;
+        background: white;
+        margin: 25px auto;
+        padding: 25px;
+        border-radius: 18px;
+        border: 2px solid #ffe1eb;
+        box-shadow: 0 0 10px #ffe5ef;
+    }
+
+    h2 {
+        color: #ff5f9e;
+        font-size: 30px;
+        font-family: 'Sriracha', cursive;
+        margin-bottom: 10px;
+        border-left: 6px solid #ff9ecb;
+        padding-left: 12px;
+    }
+
+    ul {
+        line-height: 1.9;
+        font-size: 18px;
+        padding-left: 20px;
+    }
+
+    /* โปรไฟล์ */
+    .profile-box {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .profile-box img {
+        width: 160px;
+        height: 160px;
+        border-radius: 100%;
+        object-fit: cover;
+        border: 5px solid #ffb6d9;
+        box-shadow: 0 0 10px #ffcfe0;
+    }
+
+    /* ปุ่มลิงก์เพลง */
+    .music-btn {
+        display: inline-block;
+        background: #ffb6d9;
+        padding: 10px 20px;
+        color: white;
+        border-radius: 15px;
+        font-family: 'Sriracha', cursive;
+        text-decoration: none;
+        font-size: 22px;
+        transition: 0.2s;
+    }
+
+    .music-btn:hover {
+        background: #ff8fbe;
+    }
+
+    /* กรอบรูปผลงาน */
+    .works-gallery {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .works-gallery div {
+        width: 180px;
+        height: 180px;
+        background: #ffeaf3;
+        border: 3px solid #ffbcd5;
+        border-radius: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 16px;
+        color: #ff6fa9;
+        box-shadow: 0 0 8px #ffd6e6;
+    }
+
+    /* โซเชียลมีเดียไอคอน */
+    .social a {
+        display: inline-block;
+        margin-right: 15px;
+        text-decoration: none;
+        font-size: 20px;
+        background: #ffe1ec;
+        padding: 8px 15px;
+        border-radius: 12px;
+        color: #ff4f92;
+        transition: 0.2s;
+    }
+
+    .social a:hover {
+        background: #ffb6d9;
+        color: white;
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- เมนู -->
+<nav>
+    <a href="#profile">ประวัติ</a>
+    <a href="#hobby">งานอดิเรก</a>
+    <a href="#music">รีวิวเพลง</a>
+    <a href="#works">ผลงาน</a>
+    <a href="#contact">ติดต่อ</a>
+</nav>
+
+<!-- หัวเว็บ -->
+<header>
+    <h1>Portfolio – Supaporn Piayia</h1>
+    <p>Minimal Pink Handwriting Style</p>
+</header>
+
+<!-- ประวัติ -->
+<div class="section" id="profile">
+    <h2>ประวัติส่วนตัว</h2>
+    <div class="profile-box">
+        <img src="YOUR_PROFILE_IMAGE.jpg" alt="profile">
+        <ul>
+            <li><b>ชื่อ:</b> สุภาพร เปียเยีย (พิ้งค์)</li>
+            <li><b>เชื้อชาติ:</b> ไทย</li>
+            <li><b>สัญชาติ:</b> ไทย</li>
+            <li><b>วันเกิด:</b> 5 กันยายน 2551</li>
+            <li><b>จบการศึกษา:</b> มัธยมต้น – โรงเรียนบ้านวังบูรพา</li>
+            <li><b>กำลังศึกษา:</b> วิทยาลัยเทคนิควังน้ำเย็น</li>
+        </ul>
+    </div>
+</div>
+
+<!-- งานอดิเรก -->
+<div class="section" id="hobby">
+    <h2>งานอดิเรก</h2>
+    <ul>
+        <li>ทำงานล้างรถ</li>
+        <li>ขายดอกไม้</li>
+    </ul>
+</div>
+
+<!-- รีวิวเพลง -->
+<div class="section" id="music">
+    <h2>เพลงที่ชอบ</h2>
+
+    <a class="music-btn" href="https://youtu.be/Hc4OrO4LRWw?si=A36TFlmZiq_xBkGF" target="_blank">
+        💗 คลิกเพื่อฟังเพลงที่พิ้งค์ชอบ
+    </a>
+
+    <br><br>
+
+    <!-- ฝังคลิป -->
+    <iframe width="100%" height="315" src="https://www.youtube.com/embed/Hc4OrO4LRWw"
+    title="YouTube video" frameborder="0" allowfullscreen></iframe>
+</div>
+
+<!-- ผลงาน -->
+<div class="section" id="works">
+    <h2>ผลงาน</h2>
+    <div class="works-gallery">
+        <div>รูปที่ 1</div>
+        <div>รูปที่ 2</div>
+        <div>รูปที่ 3</div>
+        <div>รูปที่ 4</div>
+        <div>รูปที่ 5</div>
+    </div>
+</div>
+
+<!-- ติดต่อ -->
+<div class="section" id="contact">
+    <h2>ช่องทางติดต่อ</h2>
+
+    <ul>
+        <li><b>เบอร์โทร:</b> 064-952-1861</li>
+        <li><b>Email:</b> supapornpiayia@gmail.com</li>
+    </ul>
+
+    <div class="social">
+        <a href="#">Facebook: พิ้ง‘งง</a>
+        <a href="#">Instagram: Pi4k_08!</a>
+    </div>
+</div>
+
+</body>
+</html>
